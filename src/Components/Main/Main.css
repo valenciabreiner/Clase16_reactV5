@@ -1,0 +1,40 @@
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+}
+
+.card {
+  width: 250px;
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sombra {
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+  width: 100%;
+  padding: 15px;
+  padding-top: 100px;
+  color: white;
+}
+
+.sombra h3 {
+  color: #d4a017;
+  font-size: 14px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.sombra p {
+  font-style: italic;
+  font-size: 14px;
+  margin: 5px 0 0 0;
+}
